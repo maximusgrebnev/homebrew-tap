@@ -1,9 +1,9 @@
 cask "emfieldbench" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.2.0"
-  sha256 arm:   "9b9f7cb993268d56ee06c63f40b1c25b58ef75e6eb27a9efd3f91a5d1c614b02",
-         intel: "38b98c26d922b6bfdf9600724970aa592991b3cba61c567c7e3a9d7cf062d011"
+  version "0.2.1"
+  sha256 arm:   "373e7c816d09d393f0acd04ea90740f7ef8f384b61f87ae05af69d59c93acc0f",
+         intel: "5457a7a01e114d88f144f5804ae681094b2c5166a2029b3ddf90dd4790e25b0a"
 
   url "https://github.com/maximusgrebnev/emfieldbench/releases/download/v#{version}/EMFieldBench-v#{version}-macos-#{arch}.dmg",
       verified: "github.com/maximusgrebnev/emfieldbench/"
