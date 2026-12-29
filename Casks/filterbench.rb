@@ -1,9 +1,9 @@
 cask "filterbench" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.1.4"
-  sha256 arm:   "ad242f0a135a71944ae17953c6ef233dbb28f762af974031e3bf0bdf6f5e21ad",
-         intel: "6fd2153fded892f209ea52994a2a81a38ecc89cc8d4e8528a502633a1940ef66"
+  version "0.2.0"
+  sha256 arm:   "7e29ef0520e7e235ae2495fe537cb18b9ef827a9e00b686cf9f3347c90275d90",
+         intel: "5c33c0ff1a33d2b0831db7030fcc6a04e68d2f7246e306b3142ad6c7aaf61310"
 
   url "https://github.com/maximusgrebnev/filterbench/releases/download/v#{version}/FilterBench-v#{version}-macos-#{arch}.dmg",
       verified: "github.com/maximusgrebnev/filterbench/"
