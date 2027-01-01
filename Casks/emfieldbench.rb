@@ -1,14 +1,14 @@
 cask "emfieldbench" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.2.1"
-  sha256 arm:   "373e7c816d09d393f0acd04ea90740f7ef8f384b61f87ae05af69d59c93acc0f",
-         intel: "5457a7a01e114d88f144f5804ae681094b2c5166a2029b3ddf90dd4790e25b0a"
+  version "0.3.1"
+  sha256 arm:   "9b2e1cbf37e731eb12cfad4e6f9e74de302b885b64b80cb225e55054f1d0b7f4",
+         intel: "87f2bbaf75aa32e6108d3742f96b2dbbedfb8af6ebe51495fc9ffd526e26e6a2"
 
   url "https://github.com/maximusgrebnev/emfieldbench/releases/download/v#{version}/EMFieldBench-v#{version}-macos-#{arch}.dmg",
       verified: "github.com/maximusgrebnev/emfieldbench/"
   name "EMFieldBench"
-  desc "Full-wave wire and 3D surface electromagnetic & antenna MoM workbench"
+  desc "Full-wave wire, 3D surface & multilayer PCB dielectric MoM antenna workbench"
   homepage "https://github.com/maximusgrebnev/emfieldbench"
 
   livecheck do
